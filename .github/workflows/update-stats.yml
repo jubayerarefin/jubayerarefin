@@ -38,7 +38,6 @@ jobs:
           username: jubayerarefin
           output_path: public/trophy.svg
           token: ${{ secrets.ACTION_TOKEN }}
-          theme: radical
 
       - name: Commit and push changes
         run: |
