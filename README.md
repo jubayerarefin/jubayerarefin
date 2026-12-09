@@ -17,7 +17,7 @@
 
 ## 🔥 Currently Working On
 
-- Building modern web apps with Laravel and NodeJS
+- Building modern web apps with Laravel, Go, Python and NodeJS
 - Exploring AI/ML tooling and AI workflows
 
 ---
