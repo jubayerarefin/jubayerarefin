@@ -1,6 +1,6 @@
-# Hi, I'm Jubayer 👋
+# Hi, I'm Jubayer Arefin 👋
 
-🏠 Based in Bangladesh · Full Stack Developer & Technical Project Manager
+🏠 Based in Bangladesh · Full Stack Software Engineer | Technical Lead | 15+ YoE
 
 💼 Open for freelance — [Upwork](https://www.upwork.com/freelancers/~018c483215845eea8b) | [Portfolio](https://jubayerarefin.info/)
 
