@@ -2,7 +2,7 @@
 
 🏠 Based in Bangladesh · Full Stack Software Engineer | Technical Lead | 15+ YoE
 
-💼 Open for freelance — [Upwork](https://www.upwork.com/freelancers/~018c483215845eea8b) | [Portfolio](https://jubayerarefin.info/)
+💼 Open for freelance — [Upwork](https://www.upwork.com/freelancers/~018c483215845eea8b) | [Portfolio](https://jubayerarefin.info/) | [LinkedIn](https://www.linkedin.com/in/jubayer-arefin/)
 
 ---
 
